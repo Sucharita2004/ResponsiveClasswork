@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- Bootstrap css cdn -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/brands.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/fontawesome.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/regular.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/solid.min.css">
+    <!--AOS css cdn link  -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+    <header>
+        <!-- navbar -->
+        <nav class="navbar navbar-expand-md bg-dark ">
+            <div class="container">
+                <a class="navbar-brand " href="#">
+                    <img src="./images/others/smart-home-logo.png" alt="navbar_logo" class="logo"></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse justify-content-around" id="navbarSupportedContent">
+                    <ul class="navbar-nav  mb-2 mb-lg-0 text-white">
+                        <li class="nav-item">
+                            <a class="nav-link active text-white p-3" aria-current="page" href="#">HOME</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link text-white p-3" href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                PAGES <i class="fa-solid fa-angle-down"></i>
+                            </a>
+
+                            <ul class="dropdown-menu bg-dark effects">
+                                <li><a class="dropdown-item text-white py-2 text-start" href="#">LANDING</a></li>
+                                <li><a class="dropdown-item text-white py-2 text-start" href="#">ABOUT US</a></li>
+                                <li><a class="dropdown-item text-white py-2 text-start" href="#">SERVICES</a></li>
+                                <li><a class="dropdown-item text-white py-2 text-start" href="#">OUR TEAM</a></li>
+                                <li><a class="dropdown-item text-white py-2 text-start" href="#">PRICING</a></li>
+                                <li><a class="dropdown-item text-white py-2 text-start" href="#">FAQ</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white p-3" href="#"> CONTACT US</a>
+                        </li>
+                    </ul>
+                </div>
+                <button class="btn  btn-warning button rounded-pill" type="submit"><i class="fa-solid fa-phone"
+                        id="phone"></i> +1
+                    (234)
+                    567-8910</button>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <!-- banner -->
+        <section class="banner d-flex align-items-center text-center">
+            <div class="container">
+                <div class="row">
+                    <h1 class="text-white">Contact Us</h1>
+                </div>
+            </div>
+        </section>
+        <!-- question part -->
+        <section class="form  section_padding">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12 col-sm-6 col-md-6 col-lg-6  form_color p-4" data-aos="fade-right">
+                        <div class="mb-4">
+                            <figure>
+                                <img src="./images/products/home.png" alt="home_img" class="homeImg">
+                            </figure>
+                        </div>
+                        <h2 class="text-white ">Have Questions?</h2>
+                        <form>
+                            <div class="d-flex">
+                                <div class="mb-4 px-5">
+                                    <label for="name"></label>
+                                    <input type="text" class="form-control" id="exampleInputname1"
+                                        aria-describedby="nameHelp" placeholder="Enter your Name">
+                                </div>
+                                <div class="mb-4">
+                                    <label for="exampleInputEmail1" class="form-label"></label>
+                                    <input type="email" class="form-control" id="exampleInputEmail1"
+                                        aria-describedby="emailHelp" placeholder="Enter a valid email address">
+                                </div>
+                            </div>
+                            <div class="mb-4">
+                                <label for="exampleInputPhone1" class="form-label text-white">Phone</label>
+                                <input type="password" class="form-control" id="exampleInputPhone1"
+                                    placeholder="Enter your Phone (e.g. +14155552675)">
+                            </div>
+                            <div class="form-floating mb-5">
+                                <textarea class="form-control" id="floatingTextarea"></textarea>
+
+                            </div>
+                            <div class="mb-4 form-check">
+                                <input type="checkbox" class="form-check-input" id="exampleCheck1">
+                                <label class="form-check-label text-white" for="exampleCheck1">I accept the <a href="#"
+                                        class="terms">Terms of Service</a></label>
+                            </div>
+                            <div class="d-grid">
+                                <button class="btn btn-light rounded-pill p-3  border-0 fw-bold button"
+                                    type="button">SEND MESSAGE</button>
+                            </div>
+                            <p class="text-white py-5">Image from <a href="#" class="free text-white">Freepik</a>
+                            </p>
+                        </form>
+                    </div>
+                    <div class="col-12 col-sm-6 col-md-6 col-lg-6" data-aos="fade-left">
+                        <figure>
+                            <img src="./images/products/smart-home (1).jpg" class="img-fluid object-fit cover card_img "
+                                alt="home_img">
+                        </figure>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- footer -->
+    <footer class="footer section_padding1">
+        <div class="container">
+            <div class="d-flex justify-content-around upper_footer">
+                <div class="row bottom">
+                    <div class="co-12 col-sm-6 col-lg-3 col-xl-3">
+                        <ul>
+                            <li class="fw-bold heading">Main office</li>
+                            <li>2102 George Urban Blvd, 3rd Floor, New York, NY ​14043</li>
+                            <li class="fw-bold heading">Phone</li>
+                            <li><a href="#" class="spacial"><i class="fa-solid fa-phone"></i>+123 456 7890</a></li>
+                            <li class="fw-bold heading">Email</li>
+                            <li><a href="#" class="spacial"><i class="fa-solid fa-envelope"></i>hi@email.com</a>
+                            </li>
+                            <li class="fst-italic">Image from <a href="#" class="free">Freepik</a></li>
+                        </ul>
+                    </div>
+                    <div class="co-12 col-sm-6 col-lg-3 col-xl-3">
+                        <ul>
+                            <li class="fw-bold heading">Quick links</li>
+                            <li><a href="#">Services</a></li>
+                            <li><a href="#">Solutions</a></li>
+                            <li><a href="#">Company</a></li>
+                            <li><a href="#">Contact Us</a></li>
+                        </ul>
+                    </div>
+                    <div class="co-12 col-sm-6 col-lg-3 col-xl-3">
+                        <ul>
+                            <li class="fw-bold heading">Our solutions</li>
+                            <li><a href="#">Smart Home</a></li>
+                            <li><a href="#">Gates & Doors</a></li>
+                            <li><a href="#">Sun Shading</a></li>
+                            <li><a href="#">Alarm System</a></li>
+                            <li><a href="#">Security</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-12 col-sm-6 col-lg-3 col-xl-3">
+                        <ul>
+                            <li class="fw-bold heading">Help & support</li>
+                            <li><a href="#">Help Center</a></li>
+                            <li><a href="#">Support</a></li>
+                            <li><a href="#">Resources</a></li>
+                            <li><a href="#">Our Blog</a></li>
+                            <li><a href="#">Our Partners</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="lower_footer p-5">
+                <p class="fw-medium fs-5">Copyright 2025 Smart Home. All Rights Reserved. <a href="#"
+                        class="border_bottom border-end px-2">Company Info </a> <a href="#"
+                        class="border_bottom border-end px-2">credits</a>
+                    <a href="#" class="border_bottom border-end px-2"> change your consent</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+    <div class="last_footer">
+        <p>.</p>
+    </div>
+
+    <!-- poper js  cdn-->
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+        integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+        crossorigin="anonymous"></script>
+    <!-- Bootstap js cdn -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"
+        integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y"
+        crossorigin="anonymous"></script>
+    <!-- aos js cdn -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- Initialize AOS -->
+    <script>
+        AOS.init();
+    </script>
+</body>
+
+</html>
